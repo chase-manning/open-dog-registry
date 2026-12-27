@@ -71,10 +71,13 @@ Send a GET request to `https://v1-3k26ucvzka-uc.a.run.app` with no API key neede
           mentalStimulationNeeds: number;
           trainingDifficulty: number;
       };
+      health?: {
+          note: string;
+          sources: { title: string; url: string }[];
+      };
       images: {
-          indoors: string;
-          outdoors: string;
-          studio: string;
+          small: { indoors: string; outdoors: string; studio: string };
+          large: { indoors: string; outdoors: string; studio: string };
       };
     }
   ]
@@ -215,11 +218,27 @@ How much mental stimulation the breed needs to stay happy and healthy. High-scor
 
 How difficult the breed is to train, including its willingness to learn new commands and behaviours. Breeds that are eager to please and quick to learn score lower, while more independent and stubborn breeds score higher. Integer from 1 to 5 inclusive (1 = Easy to train, 5 = Challenging to train).
 
+### Health
+
+#### `health`
+
+Optional object holding a `note` and `sources` for health problems the breed is known for. It is only present on some breeds, starting with flat-faced and giant breeds. If this field is missing, nobody has written a note yet. It does not mean the breed has no health problems.
+
+##### `note`
+
+String of one or two sentences describing known health problems for the breed.
+
+##### `sources`
+
+Array of objects naming the studies, veterinary colleges or kennel clubs the note is based on. Each object has `title` and `url` strings.
+
 ### Images
+
+All photo URLs in the API point to WebP files. The original JPG and PNG files are still in the repository at the same URL with the extension changed: `.jpg` for small photos and `.png` for large photos.
 
 #### Small
 
-The `images.small` object holds three JPG photo URLs at 512x512 pixels:
+The `images.small` object holds three WebP photo URLs at 512x512 pixels:
 
 ##### `indoors`
 
@@ -235,7 +254,7 @@ URL string for a studio photo of the breed against a white backdrop.
 
 #### Large
 
-The `images.large` object holds URLs for the same three photos as PNGs at 1024x1024 pixels:
+The `images.large` object holds URLs for the same three photos as WebP files at 1024x1024 pixels:
 
 ##### `indoors`
 

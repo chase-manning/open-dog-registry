@@ -104,6 +104,19 @@ test("there are no missing data points", () => {
   }
 });
 
+test("health notes are written out and sourced", () => {
+  for (const { health } of data.filter((item) => item.health)) {
+    expect(typeof health.note).toBe("string");
+    expect(health.note.trim()).not.toBe("");
+    expect(health.sources.length).toBeGreaterThan(0);
+    for (const { title, url } of health.sources) {
+      expect(typeof title).toBe("string");
+      expect(title.trim()).not.toBe("");
+      expect(url).toMatch(/^https:\/\/\S+$/);
+    }
+  }
+});
+
 test("all the images exist", () => {
   const ids = data.map((item) => item.id);
 
