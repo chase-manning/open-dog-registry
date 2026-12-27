@@ -197,6 +197,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 3
     },
+    "health": {
+      "note": "French Bulldogs are much more likely than other dogs to be diagnosed with BOAS, a breathing problem linked to a short skull. They also have a higher risk of heat-related illness than Labrador Retrievers.",
+      "sources": [
+        {
+          "title": "French Bulldogs differ to other dogs in the UK in propensity for many common disorders: a VetCompass study",
+          "url": "https://doi.org/10.1186/s40575-021-00112-3"
+        },
+        {
+          "title": "Incidence and risk factors for heat-related illness (heatstroke) in UK dogs under primary veterinary care in 2016",
+          "url": "https://doi.org/10.1038/s41598-020-66015-8"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/french-bulldog/small/indoors.webp",
@@ -515,6 +528,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 4
     },
+    "health": {
+      "note": "The Bulldog had the second highest risk of heat-related illness among 32 breeds studied. It is also much more likely than other dogs to be diagnosed with BOAS, a breathing problem linked to a short skull.",
+      "sources": [
+        {
+          "title": "English Bulldogs in the UK: a VetCompass study of their disorder predispositions and protections",
+          "url": "https://doi.org/10.1186/s40575-022-00118-5"
+        },
+        {
+          "title": "Incidence and risk factors for heat-related illness (heatstroke) in UK dogs under primary veterinary care in 2016",
+          "url": "https://doi.org/10.1038/s41598-020-66015-8"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/bulldog/small/indoors.webp",
@@ -673,6 +699,19 @@
       "exerciseNeeds": 3,
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 3
+    },
+    "health": {
+      "note": "Great Danes had the highest risk of bloat, an emergency, among dogs at US veterinary hospitals. They are also prone to dilated cardiomyopathy, a serious heart muscle disease found in 34 of 124 screened dogs.",
+      "sources": [
+        {
+          "title": "Analysis of risk factors for gastric dilatation and dilatation-volvulus in dogs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8050972/"
+        },
+        {
+          "title": "Long-term outcome and troponin I concentrations in Great Danes screened for dilated cardiomyopathy: an observational retrospective epidemiological study",
+          "url": "https://doi.org/10.1016/j.jvc.2023.03.003"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -886,6 +925,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 4
     },
+    "health": {
+      "note": "Shih Tzus are much more likely than crossbreeds to develop ulcers on the surface of the eye. They also have a moderate risk of breathing problems linked to a short skull.",
+      "sources": [
+        {
+          "title": "Corneal ulcerative disease in dogs under primary veterinary care in England: epidemiology and clinical management",
+          "url": "https://doi.org/10.1186/s40575-017-0045-5"
+        },
+        {
+          "title": "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0340604"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/shih-tzu/small/indoors.webp",
@@ -938,6 +990,19 @@
       "exerciseNeeds": 4,
       "mentalStimulationNeeds": 4,
       "trainingDifficulty": 2
+    },
+    "health": {
+      "note": "Rottweilers are much more likely than crossbreeds to develop bone cancer, though fewer than 1% of dogs are affected each year. Joint problems are also common, with elbow dysplasia found in about 38% of X-rayed dogs and hip dysplasia in about 20%.",
+      "sources": [
+        {
+          "title": "Dog breeds and conformations predisposed to osteosarcoma in the UK: a VetCompass study",
+          "url": "https://doi.org/10.1186/s40575-023-00131-2"
+        },
+        {
+          "title": "Long-term genetic selection reduced prevalence of hip and elbow dysplasia in 60 dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0172918"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -1203,6 +1268,19 @@
       "exerciseNeeds": 3,
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 2
+    },
+    "health": {
+      "note": "About a quarter of screened Newfoundlands had hip dysplasia and nearly a quarter had elbow dysplasia, both joint diseases. The breed is also prone to an inherited heart defect, a narrowing below the aortic valve that can cause early death.",
+      "sources": [
+        {
+          "title": "Long-term genetic selection reduced prevalence of hip and elbow dysplasia in 60 dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0172918"
+        },
+        {
+          "title": "Genetic evidence of subaortic stenosis in the Newfoundland dog",
+          "url": "https://doi.org/10.1136/vr.100019"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -1575,6 +1653,15 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 3
     },
+    "health": {
+      "note": "Pugs are much more likely than other dogs to be diagnosed with breathing problems linked to a short skull. They are also prone to ulcers on the surface of the eye.",
+      "sources": [
+        {
+          "title": "Health of Pug dogs in the UK: disorder predispositions and protections",
+          "url": "https://doi.org/10.1186/s40575-022-00117-6"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/pug/small/indoors.webp",
@@ -1627,6 +1714,19 @@
       "exerciseNeeds": 3,
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 2
+    },
+    "health": {
+      "note": "Boston Terriers have a moderate risk of breathing problems linked to a short skull, and about a quarter of the dogs checked were clinically affected. They are also more likely than crossbreeds to get cherry eye, though it is uncommon.",
+      "sources": [
+        {
+          "title": "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0340604"
+        },
+        {
+          "title": "Breed and conformational predispositions for prolapsed nictitating membrane gland (PNMG) in dogs in the UK: A VetCompass study",
+          "url": "https://doi.org/10.1371/journal.pone.0260538"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -1946,6 +2046,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 2
     },
+    "health": {
+      "note": "Cavalier King Charles Spaniels are strongly prone to progressive heart disease, with murmurs typically first found around age 8 in screened dogs. Fluid pockets in the spinal cord are common in scanned young dogs and increase with age, though few affected dogs show signs.",
+      "sources": [
+        {
+          "title": "Degenerative Valvular Disease in the Cavalier King Charles Spaniel: Results of the UK Breed Scheme 1991-2010",
+          "url": "https://doi.org/10.1111/jvim.14619"
+        },
+        {
+          "title": "The effect of MRI-based screening and selection on the prevalence of syringomyelia in the Dutch and Danish Cavalier King Charles Spaniels",
+          "url": "https://doi.org/10.3389/fvets.2024.1326621"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/cavalier-king-charles-spaniel/small/indoors.webp",
@@ -2051,6 +2164,19 @@
       "exerciseNeeds": 4,
       "mentalStimulationNeeds": 4,
       "trainingDifficulty": 3
+    },
+    "health": {
+      "note": "Boxers are prone to an inherited heart muscle disease that can cause fainting or sudden death. They are also much more likely than crossbreeds to get corneal ulcers (sores on the eye surface), with about one in 20 affected in a single year.",
+      "sources": [
+        {
+          "title": "Natural history of arrhythmogenic right ventricular cardiomyopathy in the Boxer dog: a prospective study",
+          "url": "https://doi.org/10.1111/jvim.12385"
+        },
+        {
+          "title": "Corneal ulcerative disease in dogs under primary veterinary care in England: epidemiology and clinical management",
+          "url": "https://doi.org/10.1186/s40575-017-0045-5"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -2264,6 +2390,19 @@
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 4
     },
+    "health": {
+      "note": "Hip and elbow joint problems are very common in screened Dogues de Bordeaux, affecting about three quarters for hips and two fifths for elbows. The breed also has a higher risk of heat-related illness than Labrador Retrievers.",
+      "sources": [
+        {
+          "title": "Prevalence of hip and elbow dysplasia in young adult dogs in Sweden",
+          "url": "https://doi.org/10.1002/vetr.70224"
+        },
+        {
+          "title": "Incidence and risk factors for heat-related illness (heatstroke) in UK dogs under primary veterinary care in 2016",
+          "url": "https://doi.org/10.1038/s41598-020-66015-8"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/dogue-de-bordeaux/small/indoors.webp",
@@ -2422,6 +2561,23 @@
       "exerciseNeeds": 2,
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 4
+    },
+    "health": {
+      "note": "Hip dysplasia (a poorly formed hip joint) is common in Bullmastiffs, affecting nearly two-thirds of dogs screened in Sweden and about a quarter in US records. The breed also has a higher risk of bone cancer than crossbreeds.",
+      "sources": [
+        {
+          "title": "Prevalence of hip and elbow dysplasia in young adult dogs in Sweden",
+          "url": "https://doi.org/10.1002/vetr.70224"
+        },
+        {
+          "title": "Long-term genetic selection reduced prevalence of hip and elbow dysplasia in 60 dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0172918"
+        },
+        {
+          "title": "Dog breeds and conformations predisposed to osteosarcoma in the UK: a VetCompass study",
+          "url": "https://doi.org/10.1186/s40575-023-00131-2"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -2634,6 +2790,15 @@
       "exerciseNeeds": 2,
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 3
+    },
+    "health": {
+      "note": "Joint problems are common in screened Mastiffs. In US X-ray records, nearly one in five of the dogs checked had hip dysplasia and about one in eight had elbow dysplasia, where those joints do not form properly.",
+      "sources": [
+        {
+          "title": "Long-term genetic selection reduced prevalence of hip and elbow dysplasia in 60 dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0172918"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -3695,6 +3860,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 3
     },
+    "health": {
+      "note": "St. Bernards seen at US veterinary hospitals in the 1980s had a higher risk of bloat, an emergency that can involve stomach twisting. Hip dysplasia (poorly formed hip joints) is also common, found in just over half of long-haired dogs screened in Sweden.",
+      "sources": [
+        {
+          "title": "Analysis of risk factors for gastric dilatation and dilatation-volvulus in dogs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8050972/"
+        },
+        {
+          "title": "Prevalence of hip and elbow dysplasia in young adult dogs in Sweden",
+          "url": "https://doi.org/10.1002/vetr.70224"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/st-bernard/small/indoors.webp",
@@ -4172,6 +4350,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 4
     },
+    "health": {
+      "note": "Pekingese have a high risk of breathing problems linked to a short skull: more than half of the dogs checked were clinically affected, and only about one in ten breathed clearly. Slipped spinal discs also occur in the breed.",
+      "sources": [
+        {
+          "title": "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0340604"
+        },
+        {
+          "title": "Characteristics of and risk factors for intervertebral disk extrusions in Pekingese",
+          "url": "https://doi.org/10.2460/javma.252.7.846"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/pekingese/small/indoors.webp",
@@ -4224,6 +4415,19 @@
       "exerciseNeeds": 3,
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 4
+    },
+    "health": {
+      "note": "At one Canadian veterinary hospital, about one in ten Great Pyrenees had Addison's disease (a hormone disorder), much higher than the rate across all dogs there. A rare inherited nerve disease can also cause worsening unsteadiness from a few months old.",
+      "sources": [
+        {
+          "title": "Prevalence and clinical features of hypoadrenocorticism in Great Pyrenees dogs in a referred population: 11 cases",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28966360/"
+        },
+        {
+          "title": "A SACS deletion variant in Great Pyrenees dogs causes autosomal recessive neuronal degeneration",
+          "url": "https://doi.org/10.1007/s00439-023-02599-1"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -4649,6 +4853,19 @@
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 4
     },
+    "health": {
+      "note": "Lhasa Apsos are much more likely than crossbreeds to get sores on the surface of the eye (corneal ulcers). An inherited disease that leads to blindness (PRA4) also occurs in the breed, and there is a DNA test for it.",
+      "sources": [
+        {
+          "title": "Corneal ulcerative disease in dogs under primary veterinary care in England: epidemiology and clinical management",
+          "url": "https://doi.org/10.1186/s40575-017-0045-5"
+        },
+        {
+          "title": "A LINE-1 insertion situated in the promoter of IMPG2 is associated with autosomal recessive progressive retinal atrophy in Lhasa Apso dogs",
+          "url": "https://doi.org/10.1186/s12863-020-00911-w"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/lhasa-apso/small/indoors.webp",
@@ -4914,6 +5131,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 3
     },
+    "health": {
+      "note": "Heart disease is a common cause of illness and death in Irish Wolfhounds, often with an irregular heartbeat. Bone cancer is also common and strongly inherited.",
+      "sources": [
+        {
+          "title": "Long-term Outcome of Irish Wolfhound Dogs with Preclinical Cardiomyopathy, Atrial Fibrillation, or Both Treated with Pimobendan, Benazepril Hydrochloride, or Methyldigoxin Monotherapy",
+          "url": "https://doi.org/10.1111/jvim.13914"
+        },
+        {
+          "title": "Heritability and genetic variance estimation of Osteosarcoma (OSA) in Irish Wolfhound, using deep pedigree information",
+          "url": "https://doi.org/10.1186/s40575-021-00109-y"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/irish-wolfhound/small/indoors.webp",
@@ -5019,6 +5249,19 @@
       "exerciseNeeds": 4,
       "mentalStimulationNeeds": 4,
       "trainingDifficulty": 3
+    },
+    "health": {
+      "note": "In Sweden, nearly two in five screened Cane Corsos had hip dysplasia and about one in five had elbow dysplasia. The breed is also much more likely than crossbreeds to get cherry eye (a prolapsed third eyelid gland).",
+      "sources": [
+        {
+          "title": "Prevalence of hip and elbow dysplasia in young adult dogs in Sweden",
+          "url": "https://doi.org/10.1002/vetr.70224"
+        },
+        {
+          "title": "Breed and conformational predispositions for prolapsed nictitating membrane gland (PNMG) in dogs in the UK: A VetCompass study",
+          "url": "https://doi.org/10.1371/journal.pone.0260538"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -6027,6 +6270,19 @@
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 3
     },
+    "health": {
+      "note": "Hip dysplasia is fairly common in the Greater Swiss Mountain Dog, showing up in about 15% to 17% of dogs screened on X-ray. A shoulder joint growth disorder called osteochondrosis was also found in 14% of screened dogs.",
+      "sources": [
+        {
+          "title": "Long-term genetic selection reduced prevalence of hip and elbow dysplasia in 60 dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0172918"
+        },
+        {
+          "title": "Prevalence of humeral head osteochondrosis in the Greater Swiss Mountain dog and the Border Collie in Switzerland",
+          "url": "https://doi.org/10.17236/sat00091"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/greater-swiss-mountain-dog/small/indoors.webp",
@@ -6663,6 +6919,19 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 4
     },
+    "health": {
+      "note": "Neapolitan Mastiffs are among the breeds at greatest risk of dying from bloat with stomach twisting. They are also prone to cherry eye, a prolapsed third eyelid gland, and are much more likely to develop it than crossbreeds.",
+      "sources": [
+        {
+          "title": "Mortality and morbidity due to gastric dilatation-volvulus syndrome in pedigree dogs in the UK",
+          "url": "https://doi.org/10.1111/j.1748-5827.2010.00949.x"
+        },
+        {
+          "title": "Breed and conformational predispositions for prolapsed nictitating membrane gland (PNMG) in dogs in the UK: A VetCompass study",
+          "url": "https://doi.org/10.1371/journal.pone.0260538"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/neapolitan-mastiff/small/indoors.webp",
@@ -7246,6 +7515,19 @@
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 2
     },
+    "health": {
+      "note": "Leonbergers have a higher risk of bone cancer than crossbreeds. The breed can also inherit a nerve disease that causes weak back legs and noisy breathing, with one known gene change explaining about 20% of affected dogs.",
+      "sources": [
+        {
+          "title": "Dog breeds and conformations predisposed to osteosarcoma in the UK: a VetCompass study",
+          "url": "https://doi.org/10.1186/s40575-023-00131-2"
+        },
+        {
+          "title": "An ARHGEF10 deletion is highly associated with a juvenile-onset inherited polyneuropathy in Leonberger and Saint Bernard dogs",
+          "url": "https://doi.org/10.1371/journal.pgen.1004635"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/leonberger/small/indoors.webp",
@@ -7298,6 +7580,15 @@
       "exerciseNeeds": 2,
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 4
+    },
+    "health": {
+      "note": "In a group of 69 Affenpinschers examined, about a quarter had a honking cough, a sign of a collapsing windpipe.",
+      "sources": [
+        {
+          "title": "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0340604"
+        }
+      ]
     },
     "images": {
       "small": {
@@ -7882,6 +8173,15 @@
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 3
     },
+    "health": {
+      "note": "Japanese Chins have a high risk of breathing problems linked to a short skull, with rates similar to Pugs, French Bulldogs and Bulldogs. Nearly half of the dogs checked were clinically affected, and fewer than a fifth had clear breathing.",
+      "sources": [
+        {
+          "title": "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0340604"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/japanese-chin/small/indoors.webp",
@@ -8306,6 +8606,19 @@
       "mentalStimulationNeeds": 3,
       "trainingDifficulty": 3
     },
+    "health": {
+      "note": "Skull and spinal cord problems are common in scanned Brussels Griffons, and over half had fluid pockets in the spinal cord. In another group of dogs checked, about a third were clinically affected by breathing problems linked to a short skull.",
+      "sources": [
+        {
+          "title": "Chiari-like malformation and syringomyelia in American Brussels Griffon dogs",
+          "url": "https://doi.org/10.1111/jvim.12421"
+        },
+        {
+          "title": "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0340604"
+        }
+      ]
+    },
     "images": {
       "small": {
         "indoors": "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images/brussels-griffon/small/indoors.webp",
@@ -8676,6 +8989,15 @@
       "exerciseNeeds": 2,
       "mentalStimulationNeeds": 2,
       "trainingDifficulty": 3
+    },
+    "health": {
+      "note": "English Toy Spaniels have a moderate risk of breathing problems linked to a short skull. Among 83 dogs checked, about two in five had clear breathing, a similar share had noisy breathing only and just under one in five were clinically affected.",
+      "sources": [
+        {
+          "title": "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds",
+          "url": "https://doi.org/10.1371/journal.pone.0340604"
+        }
+      ]
     },
     "images": {
       "small": {
