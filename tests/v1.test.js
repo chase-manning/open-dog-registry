@@ -3,6 +3,9 @@ const fs = require("fs");
 
 const IMAGE_TYPES = ["indoors", "outdoors", "studio"];
 const IMAGE_SIZES = ["small", "large"];
+const ORIGINAL_EXTENSION = { small: "jpg", large: "png" };
+const IMAGE_URL =
+  "https://raw.githubusercontent.com/chase-manning/open-dog-registry/main/images";
 
 test("has some data", () => {
   expect(data.length).toBeGreaterThan(0);
@@ -107,9 +110,22 @@ test("all the images exist", () => {
   for (const id of ids) {
     for (const type of IMAGE_TYPES) {
       for (const size of IMAGE_SIZES) {
-        const extension = size === "small" ? "jpg" : "png";
-        const path = `../images/${id}/${size}/${type}.${extension}`;
-        expect(fs.existsSync(path)).toBe(true);
+        for (const extension of ["webp", ORIGINAL_EXTENSION[size]]) {
+          const path = `../images/${id}/${size}/${type}.${extension}`;
+          expect(fs.existsSync(path)).toBe(true);
+        }
+      }
+    }
+  }
+});
+
+test("image links point at the breed's own WebP files", () => {
+  for (const { id, images } of data) {
+    for (const type of IMAGE_TYPES) {
+      for (const size of IMAGE_SIZES) {
+        expect(images[size][type]).toBe(
+          `${IMAGE_URL}/${id}/${size}/${type}.webp`
+        );
       }
     }
   }
@@ -122,7 +138,7 @@ test("there are no duplicate images", () => {
     for (let i = 0; i < IMAGE_TYPES.length; i++) {
       for (let j = i + 1; j < IMAGE_TYPES.length; j++) {
         for (const size of IMAGE_SIZES) {
-          const extension = size === "small" ? "jpg" : "png";
+          const extension = ORIGINAL_EXTENSION[size];
           const path1 = `../images/${id}/${size}/${IMAGE_TYPES[i]}.${extension}`;
           const path2 = `../images/${id}/${size}/${IMAGE_TYPES[j]}.${extension}`;
           expect(fs.readFileSync(path1)).not.toEqual(fs.readFileSync(path2));
